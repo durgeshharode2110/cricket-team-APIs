@@ -1,0 +1,29 @@
+GET http://localhost:5003/players/
+
+###
+POST http://localhost:5003/players/
+Content-Type: application/json 
+
+{
+  "playerName": "Vishalo",
+  "jerseyNumber": 19,
+  "role": "Bowle1"
+}
+
+###
+
+GET http://localhost:5003/players/14/
+
+###
+PUT http://localhost:5003/players/13/
+Content-Type: application/json
+
+{
+  "playerName": "Maneesh",
+  "jerseyNumber": 54,
+  "role": "All-rounder"
+}
+
+###
+
+DELETE http://localhost:5003/players/14/
